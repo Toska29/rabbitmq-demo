@@ -1,0 +1,20 @@
+spring:
+  application:
+    name: rabbitmq-application
+
+  rabbitmq:
+    host: localhost
+    port: 5672
+    username: guest
+    password: guest
+
+rabbitmq:
+  queue:
+   text: toska_queue_text_demo
+   json: toska_queue_json_demo
+  exchange: toska_exchange_demo
+  routing:
+   key:
+    text: toska_routing_key_text_demo
+    json: toska_routing_key_json_demo
+
